@@ -9,5 +9,9 @@ internal enum SoundType
     SpongeSqueeze,
     SpongeRelease,
     KittySqueeze,
-    KittyRelease
+    KittyRelease,
+    PenguinSqueeze,
+    PenguinRelease,
+    DuckSqueeze,
+    DuckRelease
 }

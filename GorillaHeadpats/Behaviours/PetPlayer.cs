@@ -28,7 +28,7 @@ internal class PetPlayer : MonoBehaviour
         if (patSound == SoundType.None) return;
 
         int soundIndex = GetSoundIndex(patSound);
-        float tapVolume = Mathf.Clamp(Mod.Volume.Value, 0.05f, 0.5f);
+        float tapVolume = Mathf.Clamp(Plugin.Volume.Value, 0.05f, 0.5f);
 
         VRRig localRig = GorillaTagger.Instance.offlineVRRig;
         localRig.PlayHandTapLocal(soundIndex, isLeftHand, tapVolume);
@@ -45,6 +45,10 @@ internal class PetPlayer : MonoBehaviour
         SoundType.SpongeRelease => 194,
         SoundType.KittySqueeze => 235,
         SoundType.KittyRelease => 236,
+        SoundType.PenguinSqueeze => 154,
+        SoundType.PenguinRelease => 155,
+        SoundType.DuckSqueeze => 75,
+        SoundType.DuckRelease => 76,
         _ => 159
     };
 }

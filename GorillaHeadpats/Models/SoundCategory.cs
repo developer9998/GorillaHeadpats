@@ -3,7 +3,9 @@
 internal enum SoundCategory
 {
     Default,
-    Raccoon,
+    Duck,
     Sponge,
-    Kitty
+    Cat,
+    Raccoon,
+    Penguin
 }
